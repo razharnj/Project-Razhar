@@ -1,6 +1,7 @@
 # Library Book Management System
 #
-# Deskripsi: Mini aplikasi berbasis python untuk menampilkan menu CRUD sistem inventori perpustakaan
+# Deskripsi: 
+## Mini aplikasi berbasis python untuk menampilkan menu CRUD sistem inventori perpustakaan
 #
 # Memiliki:
 ## Fungsi CRUD sebagai dasar
